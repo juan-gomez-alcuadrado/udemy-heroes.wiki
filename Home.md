@@ -1,1 +1,5 @@
-Welcome to the udemy-heroes wiki!
+Bienvenidos a udemy-heroes wiki!
+
+### Instalcion
+
+[instalacion](instalacion)
